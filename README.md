@@ -42,10 +42,10 @@ AutoStorage keeps its settings and history in an `AppData` folder next to the pr
 
 ### Verify the download
 
-SHA-256 for version 0.1.1:
+SHA-256 for version 1.1.2:
 
 ```text
-2E81DD93792CADB7005C4AF9B15E0634A99842CEE7958F54CDD938074FEE8AD9
+9B2696379EA74068C3CFBD5736B507EE12A2BBF4D0999BC44A996A3CBC4556F7
 ```
 
 In PowerShell:
@@ -54,7 +54,7 @@ In PowerShell:
 Get-FileHash .\AutoStorage.exe -Algorithm SHA256
 ```
 
-You can also [check this fingerprint on VirusTotal](https://www.virustotal.com/gui/search/2E81DD93792CADB7005C4AF9B15E0634A99842CEE7958F54CDD938074FEE8AD9).
+You can also [check this fingerprint on VirusTotal](https://www.virustotal.com/gui/search/9B2696379EA74068C3CFBD5736B507EE12A2BBF4D0999BC44A996A3CBC4556F7).
 
 ## Requirements
 
